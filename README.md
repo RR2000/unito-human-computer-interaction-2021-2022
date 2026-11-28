@@ -1,7 +1,7 @@
 # Booking App for Private Lessons
-### Laboratorio IUM A.A. 2021/2022
-University project that consist in a Java Servlet, a WebApp in Vue.js and this Android App
-The project is a completly working app that allows you to book private lessons.
+### Human-Computer Interaction (IUM) lab, academic year 2021/2022
+University project that consists of a Java Servlet, a WebApp in Vue.js and this Android App
+The project is a completely working app that allows you to book private lessons.
 
 ## Screenshots
 ### User
